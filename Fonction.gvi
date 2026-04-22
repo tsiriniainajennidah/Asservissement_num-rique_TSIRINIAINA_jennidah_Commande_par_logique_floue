@@ -1,0 +1,425 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SourceFile Checksum="7BB48D845D73F2EE51D3233A2431F8F51C028783C591EEF39528BE01AE982538788EAED65C9ED0EB5103525AD9108353EE92AAAE5613ECB19C5E89D58F62295C" Timestamp="1DCD287356A4385" xmlns="http://www.ni.com/PlatformFramework">
+	<SourceModelFeatureSet>
+		<ParsableNamespace AssemblyFileVersion="8.4.0.49575" FeatureSetName="Commandes LabVIEW" Name="http://www.ni.com/Controls.LabVIEW.Design" OldestCompatibleVersion="8.1.0.49152" Version="8.1.0.49152" />
+		<ParsableNamespace AssemblyFileVersion="8.4.0.49575" FeatureSetName="LabVIEW Virtual Instrument" Name="http://www.ni.com/LabVIEW.VI" OldestCompatibleVersion="8.1.0.49152" Version="8.1.0.49152" />
+		<ParsableNamespace AssemblyFileVersion="8.4.0.49575" FeatureSetName="Composantes de langage communes" Name="http://www.ni.com/MocCommon" OldestCompatibleVersion="8.1.0.49152" Version="8.1.0.49152" />
+		<ParsableNamespace AssemblyFileVersion="8.4.0.49575" FeatureSetName="Éditeur" Name="http://www.ni.com/PanelCommon" OldestCompatibleVersion="6.1.0.0" Version="6.1.0.49152" />
+		<ParsableNamespace AssemblyFileVersion="8.4.0.49575" FeatureSetName="Éditeur" Name="http://www.ni.com/PlatformFramework" OldestCompatibleVersion="8.1.0.49152" Version="8.1.0.49152" />
+		<ApplicationVersionInfo Build="8.4.0.49575" Name="LabVIEW NXG" Version="5.1.0" />
+	</SourceModelFeatureSet>
+	<VirtualInstrument Id="8cefa406b324affa17baaca08c24a0a" xmlns="http://www.ni.com/LabVIEW.VI">
+		<Icon Id="7f4c07663b1f4a399fcc1283496451bf" ListViewIconCrop="0 0 40 40" xmlns="http://www.ni.com/PlatformFramework">
+			<IconPanel Height="[float]40" Id="bf4151c30a104d119b64d659db45ceb1" Left="[float]0" PanelSizeMode="Resize" Top="[float]0" Width="[float]40">
+				<IconTemplate ClipMargin="[SMThickness]3,3,3,3" Height="[float]40" Id="bd7358a72c984df4b73b575a2c490159" Left="[float]0" TemplateName="[string]Gray" Top="[float]0" Width="[float]40">
+					<Rectangle Fill="[SMSolidColorBrush]#ff727272" Id="fdf14f177c64fbca6a984d464121e61" IsHitTestVisible="[bool]False" Left="[float]0" RadiusX="[float]4" RadiusY="[float]4" Top="[float]0" />
+					<Rectangle Fill="[SMSolidColorBrush]#ffe5e5e5" Id="54887aca098d4345998b19ce139d4ae5" IsHitTestVisible="[bool]False" Left="[float]0" Margin="[SMThickness]1,1,1,1" RadiusX="[float]2.5" RadiusY="[float]2.5" Stroke="[SMSolidColorBrush]#fff2f2f2" Top="[float]0" />
+					<FileNameText Attached="[bool]True" Id="8633bab7e432438fa1b647105be32775" Left="[float]0" Margin="[SMThickness]2,2,2,2" SizeMode="[TextModelSizeMode]AutoFont" Text="[string]Fonction" TextAlignment="[TextAlignment]Center" TextWrapping="[TextWrapping]Wrap" Top="[float]0" VerticalScrollBarVisibility="[ScrollBarVisibility]Hidden">
+						<FontSetting FontFamily="Segoe UI" FontSize="6.75" Id="3994434fbcc04740ade027514d70c189" />
+					</FileNameText>
+				</IconTemplate>
+			</IconPanel>
+		</Icon>
+		<ConnectorPane Height="40" Id="6a5f733d8211450d90c1dc5d9d84b1d8" ListViewHeight="40" ListViewWidth="150" Width="40" xmlns="http://www.ni.com/PlatformFramework">
+			<ConnectorPaneTerminal />
+			<ConnectorPaneTerminal Hotspot="0 15" />
+			<ConnectorPaneTerminal Hotspot="0 25" />
+			<ConnectorPaneTerminal Hotspot="0 35" />
+			<ConnectorPaneTerminal Hotspot="15 0" />
+			<ConnectorPaneTerminal Hotspot="25 0" />
+			<ConnectorPaneTerminal Hotspot="40 5" />
+			<ConnectorPaneTerminal Hotspot="40 15" />
+			<ConnectorPaneTerminal Hotspot="40 25" />
+			<ConnectorPaneTerminal Hotspot="40 35" />
+			<ConnectorPaneTerminal Hotspot="15 40" />
+			<ConnectorPaneTerminal Hotspot="25 40" />
+		</ConnectorPane>
+		<DiagramUnplacedItems Id="6a7abfd236044056a0f97957ff1a4ad3" xmlns="http://www.ni.com/MocCommon" />
+		<FrontPanelUnplacedItems Id="80d5aeaf72e047e28db6790ff64fa9f6" Left="[float]0" PanelSizeMode="Fixed" Top="[float]0" />
+		<BlockDiagram Id="2c653661750149c2a489ad16a748f1cd">
+			<WhileLoop Bounds="-50 -95 1487 755" DiagramId="23ef4e5fb45b4e098cc27ba4f89513d1" Id="1b05c16a90164433bd7bd017f069b7b2" Label="75515c6e5b4d4feab6ff5d1d6159f19d">
+				<LoopIteration Bounds="5 725 15 15" Id="ba7e863815114f04bdac1b4c744d4299" />
+				<LoopCondition Bounds="1310 585 15 15" Id="d15cba4623a4442ab7a5db22fc946efc" />
+				<Subtract Bounds="265 245 30 30" Id="e614af9ef364d7894224f6a3a3c95f0" />
+				<Literal Bounds="195 245 40 16" DataType="Double" Id="7c8442e0deaf412bba63f25015f8aa57" Label="9b837a6e06ad41bf803a38ab7d7c5b47" xmlns="http://www.ni.com/MocCommon">
+					<p.Data>0x403E000000000000</p.Data>
+					<NumericBehavior Interpretation="Exact" ValueFormatter="DisplayFormat=Automatic:Digits=6:DigitDisplayType=SignificantDigits:MinimumFieldWidth=0:AlwaysShowSign=False:ShowThousandsSeparator=False" />
+				</Literal>
+				<Wire Id="6f4ef324f40242678753056bce605d51" Joints="N(7c8442e0deaf412bba63f25015f8aa57:Out)|(235,250) N(e614af9ef364d7894224f6a3a3c95f0:x)|(265,250)" xmlns="http://www.ni.com/PlatformFramework" />
+				<Divide Bounds="380 255 30 30" Id="78e378565cd248efa1bb2da7a2bb9bab" />
+				<MaxAndMin Bounds="470 265 30 30" Id="3a5c2dfaa568499482c850cf2bec7e35">
+					<ConfigurableDataTypeTerminal DataType="Double" DesiredType="Boolean" Direction="Output" Hotspot="30 20" Id="min(x,y)" xmlns="http://www.ni.com/PlatformFramework" />
+					<ConfigurableDataTypeTerminal DataType="Double" DesiredType="Boolean" Direction="Output" Hotspot="30 5" Id="max(x,y)" xmlns="http://www.ni.com/PlatformFramework" />
+				</MaxAndMin>
+				<Wire Id="77bd71fcb382414bbe2ef796463cb748" Joints="N(e614af9ef364d7894224f6a3a3c95f0:x-y)|(295,260) N(78e378565cd248efa1bb2da7a2bb9bab:x)|(380,260)" xmlns="http://www.ni.com/PlatformFramework" />
+				<Literal Bounds="310 270 40 16" DataType="Double" Id="ebffab7d7285459a99c9e16276c962d1" Label="34cc47781f8546638f73fd335aa23631" xmlns="http://www.ni.com/MocCommon">
+					<p.Data>0x403E000000000000</p.Data>
+					<NumericBehavior Interpretation="Exact" ValueFormatter="DisplayFormat=Automatic:Digits=6:DigitDisplayType=SignificantDigits:MinimumFieldWidth=0:AlwaysShowSign=False:ShowThousandsSeparator=False" />
+				</Literal>
+				<Wire Id="bbeb37c01aa540dc946c92179ade5fd8" Joints="N(ebffab7d7285459a99c9e16276c962d1:Out)|(350,275) N(78e378565cd248efa1bb2da7a2bb9bab:y)|(380,275)" xmlns="http://www.ni.com/PlatformFramework" />
+				<Literal Bounds="410 280 40 16" DataType="Double" Id="e5f137b3d97648e687613a77cc34f308" Label="a65d3177b7854e7d8df82eb4917a14aa" xmlns="http://www.ni.com/MocCommon">
+					<p.Data>0x0</p.Data>
+					<NumericBehavior Interpretation="Exact" ValueFormatter="DisplayFormat=Automatic:Digits=6:DigitDisplayType=SignificantDigits:MinimumFieldWidth=0:AlwaysShowSign=False:ShowThousandsSeparator=False" />
+				</Literal>
+				<Wire Id="3f97f0d2bb9d42549eae97a267661852" Joints="N(e5f137b3d97648e687613a77cc34f308:Out)|(450,285) N(3a5c2dfaa568499482c850cf2bec7e35:y)|(470,285)" xmlns="http://www.ni.com/PlatformFramework" />
+				<NodeLabel AttachedTo="7c8442e0deaf412bba63f25015f8aa57" Bounds="195 227 30 15" Id="9b837a6e06ad41bf803a38ab7d7c5b47" Visible="False" xmlns="http://www.ni.com/PlatformFramework">
+					<p.Text>x</p.Text>
+				</NodeLabel>
+				<NodeLabel AttachedTo="ebffab7d7285459a99c9e16276c962d1" Bounds="310 252 30 15" Id="34cc47781f8546638f73fd335aa23631" Visible="False" xmlns="http://www.ni.com/PlatformFramework">
+					<p.Text>y</p.Text>
+				</NodeLabel>
+				<NodeLabel AttachedTo="e5f137b3d97648e687613a77cc34f308" Bounds="410 262 30 15" Id="a65d3177b7854e7d8df82eb4917a14aa" Visible="False" xmlns="http://www.ni.com/PlatformFramework">
+					<p.Text>y</p.Text>
+				</NodeLabel>
+				<Wire Id="a8d52045104042f1b5c1642975a21e50" Joints="N(3fb20af76ad943bf9d34f4938c229bb4:Value)|(1250,590) N(d15cba4623a4442ab7a5db22fc946efc:Input)|(1310,590)" xmlns="http://www.ni.com/PlatformFramework" />
+				<Wire Id="25784609c1e14b1fb42964789debe9b7" Joints="N(b8cf6c036a8b45979b6df1c2ba535ed1:Value)|(140,280) h(50) B(1) v(-15) N(e614af9ef364d7894224f6a3a3c95f0:y)|(265,265) B(1) v(90) B(4) N(5344239c513144bf8149536d3ee70ae1:y)|(260,370) B(4) v(65) B(6) N(1fab3c7cf44845d4b0745891a1ba79a3:x)|(265,435) B(6) v(85) N(6ee65b69b89a4e2c9617503d1620e795:x)|(265,520)" xmlns="http://www.ni.com/PlatformFramework" />
+				<DataAccessor Bounds="1210 585 40 15" DataItem="51691ad19c954c56846f88013a2d3adb" Id="3fb20af76ad943bf9d34f4938c229bb4" Label="fa444ace4e544ac282bb95f8b4c0333d" xmlns="http://www.ni.com/MocCommon">
+					<Terminal DataType="Boolean" Direction="Output" Hotspot="40 5" Id="Value" xmlns="http://www.ni.com/PlatformFramework" />
+				</DataAccessor>
+				<NodeLabel AttachedTo="3fb20af76ad943bf9d34f4938c229bb4" Bounds="1175 585 30 14" Id="fa444ace4e544ac282bb95f8b4c0333d" xmlns="http://www.ni.com/PlatformFramework">
+					<p.Text>STOP</p.Text>
+				</NodeLabel>
+				<Wait Bounds="1285 545 40 40" Id="49b099364c5e4d29a0f44ffda91ce2b5" />
+				<Literal Bounds="1215 560 40 16" DataType="UInt32" Id="a9c99f5fc9fe414dbc7a637073b5acdc" Label="f35597acb6ac4fe081a7d5490c585e81" xmlns="http://www.ni.com/MocCommon">
+					<p.Data>100</p.Data>
+					<NumericBehavior Interpretation="Exact" ValueFormatter="DisplayFormat=Automatic:Digits=0:DigitDisplayType=DigitsOfPrecision:MinimumFieldWidth=0:AlwaysShowSign=False:ShowThousandsSeparator=False" />
+				</Literal>
+				<Wire Id="ffd467b1f08c4248920c5a8a55a1dc0c" Joints="N(a9c99f5fc9fe414dbc7a637073b5acdc:Out)|(1255,565) N(49b099364c5e4d29a0f44ffda91ce2b5:time to wait)|(1285,565)" xmlns="http://www.ni.com/PlatformFramework" />
+				<NodeLabel AttachedTo="a9c99f5fc9fe414dbc7a637073b5acdc" Bounds="1180 560 30 15" Id="f35597acb6ac4fe081a7d5490c585e81" Visible="False" xmlns="http://www.ni.com/PlatformFramework">
+					<p.Text>attente (millisecondes)</p.Text>
+				</NodeLabel>
+				<DataAccessor Bounds="635 295 40 15" DataItem="c861975422e94a908e1b78faaf7aadb5" Id="916fed8a9c448998b0dffc438d2e8c3" Label="14693d1c426f412c92eec4c3dde20f41" xmlns="http://www.ni.com/MocCommon">
+					<Terminal DataType="Double" Direction="Input" Hotspot="3 5" Id="Value" xmlns="http://www.ni.com/PlatformFramework" />
+				</DataAccessor>
+				<NodeLabel AttachedTo="916fed8a9c448998b0dffc438d2e8c3" Bounds="680 295 36 14" Id="14693d1c426f412c92eec4c3dde20f41" xmlns="http://www.ni.com/PlatformFramework">
+					<p.Text>FROID</p.Text>
+				</NodeLabel>
+				<Wire Id="9bf8bf18146f4e219b742447b00e199b" Joints="N(78e378565cd248efa1bb2da7a2bb9bab:x/y)|(410,270) N(3a5c2dfaa568499482c850cf2bec7e35:x)|(470,270)" xmlns="http://www.ni.com/PlatformFramework" />
+				<Wire Id="586205a63dcc473292371b738aa73141" Joints="N(a74ea45ce5134fceaa28dc2186def801:x/y)|(410,455) h(10) v(-35) N(8a598f1be8254fbc987233a63da239d4:y)|(440,420)" xmlns="http://www.ni.com/PlatformFramework" />
+				<Subtract Bounds="265 430 30 30" Id="1fab3c7cf44845d4b0745891a1ba79a3" />
+				<Literal Bounds="210 445 40 16" DataType="Double" Id="71e0b1a83d3341ecb2b7fe149ac714e7" Label="e2dc7ec619e44c95a4dc7a5f7f8b1e39" xmlns="http://www.ni.com/MocCommon">
+					<p.Data>0x4034000000000000</p.Data>
+					<NumericBehavior Interpretation="Exact" ValueFormatter="DisplayFormat=Automatic:Digits=6:DigitDisplayType=SignificantDigits:MinimumFieldWidth=0:AlwaysShowSign=False:ShowThousandsSeparator=False" />
+				</Literal>
+				<Wire Id="4d17a7eb25454bd5a8c315f88a5e5147" Joints="N(71e0b1a83d3341ecb2b7fe149ac714e7:Out)|(250,450) N(1fab3c7cf44845d4b0745891a1ba79a3:y)|(265,450)" xmlns="http://www.ni.com/PlatformFramework" />
+				<Divide Bounds="380 440 30 30" Id="a74ea45ce5134fceaa28dc2186def801" />
+				<Wire Id="26954e74a77445d686ac1e8993947215" Joints="N(1fab3c7cf44845d4b0745891a1ba79a3:x-y)|(295,445) N(a74ea45ce5134fceaa28dc2186def801:x)|(380,445)" xmlns="http://www.ni.com/PlatformFramework" />
+				<Literal Bounds="310 455 40 16" DataType="Double" Id="cf9894f0e5bb46a0b24e81fd7433fe8d" Label="8fa9a896affb4fb797bf70189216b043" xmlns="http://www.ni.com/MocCommon">
+					<p.Data>0x403E000000000000</p.Data>
+					<NumericBehavior Interpretation="Exact" ValueFormatter="DisplayFormat=Automatic:Digits=6:DigitDisplayType=SignificantDigits:MinimumFieldWidth=0:AlwaysShowSign=False:ShowThousandsSeparator=False" />
+				</Literal>
+				<Wire Id="cdc5f7fca7bf4f68b36a274ed914f7bb" Joints="N(cf9894f0e5bb46a0b24e81fd7433fe8d:Out)|(350,460) N(a74ea45ce5134fceaa28dc2186def801:y)|(380,460)" xmlns="http://www.ni.com/PlatformFramework" />
+				<NodeLabel AttachedTo="71e0b1a83d3341ecb2b7fe149ac714e7" Bounds="210 427 30 15" Id="e2dc7ec619e44c95a4dc7a5f7f8b1e39" Visible="False" xmlns="http://www.ni.com/PlatformFramework">
+					<p.Text>x</p.Text>
+				</NodeLabel>
+				<NodeLabel AttachedTo="cf9894f0e5bb46a0b24e81fd7433fe8d" Bounds="310 437 30 15" Id="8fa9a896affb4fb797bf70189216b043" Visible="False" xmlns="http://www.ni.com/PlatformFramework">
+					<p.Text>y</p.Text>
+				</NodeLabel>
+				<Wire Id="117c8cf43bca4c999b34f35ea2fac56f" Joints="N(a70b916ebaad40d0b5738e151143af6a:max(x,y\))|(560,405) h(25) B(1) v(-295) N(6a84722fa7ff434ebef7952179efa1d7:x)|(645,110) B(1) v(5) B(4) N(ca7256ef86ec46eaba573f90ef088702:c0t0v)|(800,410) B(4) v(40) h(50) B(7) N(4bb88ac049fc436a9aa2a92f015efd7a:Value)|(643,450) B(7) v(20) N(e1f2cf1135ba4161b6331bd3ccb589e3:c1t0v)|(950,470)" xmlns="http://www.ni.com/PlatformFramework" />
+				<Subtract Bounds="260 350 30 30" Id="5344239c513144bf8149536d3ee70ae1" />
+				<Literal Bounds="200 350 40 16" DataType="Double" Id="6b2831a2767348af85c6d1be6359e176" Label="60a5f919673c42bc925985ea211f71de" xmlns="http://www.ni.com/MocCommon">
+					<p.Data>0x4051800000000000</p.Data>
+					<NumericBehavior Interpretation="Exact" ValueFormatter="DisplayFormat=Automatic:Digits=6:DigitDisplayType=SignificantDigits:MinimumFieldWidth=0:AlwaysShowSign=False:ShowThousandsSeparator=False" />
+				</Literal>
+				<Wire Id="7d4b077de3384decac5bd06a41a0c705" Joints="N(6b2831a2767348af85c6d1be6359e176:Out)|(240,355) N(5344239c513144bf8149536d3ee70ae1:x)|(260,355)" xmlns="http://www.ni.com/PlatformFramework" />
+				<Divide Bounds="385 360 30 30" Id="1ef7647e97b24097995adf4ad07f45a9" />
+				<Wire Id="f6f3864944d3458e95b9fb54d0f4f8d5" Joints="N(5344239c513144bf8149536d3ee70ae1:x-y)|(290,365) N(1ef7647e97b24097995adf4ad07f45a9:x)|(385,365)" xmlns="http://www.ni.com/PlatformFramework" />
+				<Literal Bounds="310 375 40 16" DataType="Double" Id="ebb7cbf896b84f7fba4ac539fe698c00" Label="e52c700515a4427b54ef77cd14fadc0" xmlns="http://www.ni.com/MocCommon">
+					<p.Data>0x403E000000000000</p.Data>
+					<NumericBehavior Interpretation="Exact" ValueFormatter="DisplayFormat=Automatic:Digits=6:DigitDisplayType=SignificantDigits:MinimumFieldWidth=0:AlwaysShowSign=False:ShowThousandsSeparator=False" />
+				</Literal>
+				<Wire Id="5433ab23243f49a4b2e6651584f0a0bc" Joints="N(ebb7cbf896b84f7fba4ac539fe698c00:Out)|(350,380) N(1ef7647e97b24097995adf4ad07f45a9:y)|(385,380)" xmlns="http://www.ni.com/PlatformFramework" />
+				<Wire Id="a51ce49b23b249f1a53edbc3d0960802" Joints="N(1ef7647e97b24097995adf4ad07f45a9:x/y)|(415,375) h(5) v(30) N(8a598f1be8254fbc987233a63da239d4:x)|(440,405)" xmlns="http://www.ni.com/PlatformFramework" />
+				<MaxAndMin Bounds="440 400 30 30" Id="8a598f1be8254fbc987233a63da239d4">
+					<ConfigurableDataTypeTerminal DataType="Double" DesiredType="Boolean" Direction="Output" Hotspot="30 20" Id="min(x,y)" xmlns="http://www.ni.com/PlatformFramework" />
+					<ConfigurableDataTypeTerminal DataType="Double" DesiredType="Boolean" Direction="Output" Hotspot="30 5" Id="max(x,y)" xmlns="http://www.ni.com/PlatformFramework" />
+				</MaxAndMin>
+				<Wire Id="85a45e8edacf42639c3241edd515e600" Joints="N(8a598f1be8254fbc987233a63da239d4:min(x,y\))|(470,420) N(a70b916ebaad40d0b5738e151143af6a:y)|(530,420)" xmlns="http://www.ni.com/PlatformFramework" />
+				<MaxAndMin Bounds="530 400 30 30" Id="a70b916ebaad40d0b5738e151143af6a">
+					<ConfigurableDataTypeTerminal DataType="Double" DesiredType="Boolean" Direction="Output" Hotspot="30 20" Id="min(x,y)" xmlns="http://www.ni.com/PlatformFramework" />
+					<ConfigurableDataTypeTerminal DataType="Double" DesiredType="Boolean" Direction="Output" Hotspot="30 5" Id="max(x,y)" xmlns="http://www.ni.com/PlatformFramework" />
+				</MaxAndMin>
+				<Literal Bounds="480 400 40 16" DataType="Double" Id="b5b9907505104f4f8bd13398ffa457c1" Label="fbcd827c68154edb91e4baa95e9a4238" xmlns="http://www.ni.com/MocCommon">
+					<p.Data>0x0</p.Data>
+					<NumericBehavior Interpretation="Exact" ValueFormatter="DisplayFormat=Automatic:Digits=6:DigitDisplayType=SignificantDigits:MinimumFieldWidth=0:AlwaysShowSign=False:ShowThousandsSeparator=False" />
+				</Literal>
+				<Wire Id="984a80fcec04789b726b3665872ef5b" Joints="N(b5b9907505104f4f8bd13398ffa457c1:Out)|(520,405) N(a70b916ebaad40d0b5738e151143af6a:x)|(530,405)" xmlns="http://www.ni.com/PlatformFramework" />
+				<NodeLabel AttachedTo="6b2831a2767348af85c6d1be6359e176" Bounds="200 332 30 15" Id="60a5f919673c42bc925985ea211f71de" Visible="False" xmlns="http://www.ni.com/PlatformFramework">
+					<p.Text>x</p.Text>
+				</NodeLabel>
+				<NodeLabel AttachedTo="ebb7cbf896b84f7fba4ac539fe698c00" Bounds="310 357 30 15" Id="e52c700515a4427b54ef77cd14fadc0" Visible="False" xmlns="http://www.ni.com/PlatformFramework">
+					<p.Text>y</p.Text>
+				</NodeLabel>
+				<NodeLabel AttachedTo="b5b9907505104f4f8bd13398ffa457c1" Bounds="480 382 30 15" Id="fbcd827c68154edb91e4baa95e9a4238" Visible="False" xmlns="http://www.ni.com/PlatformFramework">
+					<p.Text>x</p.Text>
+				</NodeLabel>
+				<DataAccessor Bounds="640 445 40 15" DataItem="48d8afd313646cd8cb91706e24913f8" Id="4bb88ac049fc436a9aa2a92f015efd7a" Label="a8d02507fa3e4abea832a7596e4dadcb" xmlns="http://www.ni.com/MocCommon">
+					<Terminal DataType="Double" Direction="Input" Hotspot="3 5" Id="Value" xmlns="http://www.ni.com/PlatformFramework" />
+				</DataAccessor>
+				<NodeLabel AttachedTo="4bb88ac049fc436a9aa2a92f015efd7a" Bounds="685 445 40 14" Id="a8d02507fa3e4abea832a7596e4dadcb" xmlns="http://www.ni.com/PlatformFramework">
+					<p.Text>MOYEN</p.Text>
+				</NodeLabel>
+				<Subtract Bounds="265 515 30 30" Id="6ee65b69b89a4e2c9617503d1620e795" />
+				<Literal Bounds="195 530 40 16" DataType="Double" Id="c8e714dad9824ff9bd3962b90e5ef74b" Label="df5f3fe588b144bf9224467f07426792" xmlns="http://www.ni.com/MocCommon">
+					<p.Data>0x404E000000000000</p.Data>
+					<NumericBehavior Interpretation="Exact" ValueFormatter="DisplayFormat=Automatic:Digits=6:DigitDisplayType=SignificantDigits:MinimumFieldWidth=0:AlwaysShowSign=False:ShowThousandsSeparator=False" />
+				</Literal>
+				<Wire Id="25e94b82fc76403aa1e905f5505f0ef3" Joints="N(c8e714dad9824ff9bd3962b90e5ef74b:Out)|(235,535) N(6ee65b69b89a4e2c9617503d1620e795:y)|(265,535)" xmlns="http://www.ni.com/PlatformFramework" />
+				<Divide Bounds="385 525 30 30" Id="b9dcf959505f4427a894de8c7158fc54" />
+				<Wire Id="b362b01af48c4c4e8446e7ba3c5e2c08" Joints="N(6ee65b69b89a4e2c9617503d1620e795:x-y)|(295,530) N(b9dcf959505f4427a894de8c7158fc54:x)|(385,530)" xmlns="http://www.ni.com/PlatformFramework" />
+				<Literal Bounds="315 540 40 16" DataType="Double" Id="75c441c5884b49f3aee7bc0603fd60e0" Label="8b61cbf6f3884c67b730b598831c7afe" xmlns="http://www.ni.com/MocCommon">
+					<p.Data>0x4044000000000000</p.Data>
+					<NumericBehavior Interpretation="Exact" ValueFormatter="DisplayFormat=Automatic:Digits=6:DigitDisplayType=SignificantDigits:MinimumFieldWidth=0:AlwaysShowSign=False:ShowThousandsSeparator=False" />
+				</Literal>
+				<Wire Id="1581c46241914077b23f562d24b3b3fd" Joints="N(75c441c5884b49f3aee7bc0603fd60e0:Out)|(355,545) N(b9dcf959505f4427a894de8c7158fc54:y)|(385,545)" xmlns="http://www.ni.com/PlatformFramework" />
+				<Wire Id="3d0c543a560c4066b07d745bcaa93c83" Joints="N(b9dcf959505f4427a894de8c7158fc54:x/y)|(415,540) N(6615658d4edf49bf934182bccb9ae5fe:y)|(485,540)" xmlns="http://www.ni.com/PlatformFramework" />
+				<MaxAndMin Bounds="485 520 30 30" Id="6615658d4edf49bf934182bccb9ae5fe">
+					<ConfigurableDataTypeTerminal DataType="Double" DesiredType="Boolean" Direction="Output" Hotspot="30 20" Id="min(x,y)" xmlns="http://www.ni.com/PlatformFramework" />
+					<ConfigurableDataTypeTerminal DataType="Double" DesiredType="Boolean" Direction="Output" Hotspot="30 5" Id="max(x,y)" xmlns="http://www.ni.com/PlatformFramework" />
+				</MaxAndMin>
+				<Literal Bounds="415 520 40 16" DataType="Double" Id="67561ea7da0b4fa291523e757d1cb4c7" Label="f16b308adcca4343b6e4bd41e4dce974" xmlns="http://www.ni.com/MocCommon">
+					<p.Data>0x0</p.Data>
+					<NumericBehavior Interpretation="Exact" ValueFormatter="DisplayFormat=Automatic:Digits=6:DigitDisplayType=SignificantDigits:MinimumFieldWidth=0:AlwaysShowSign=False:ShowThousandsSeparator=False" />
+				</Literal>
+				<Wire Id="7adfc0ae69bc49a1886c71c180c004e4" Joints="N(67561ea7da0b4fa291523e757d1cb4c7:Out)|(455,525) N(6615658d4edf49bf934182bccb9ae5fe:x)|(485,525)" xmlns="http://www.ni.com/PlatformFramework" />
+				<NodeLabel AttachedTo="c8e714dad9824ff9bd3962b90e5ef74b" Bounds="195 512 30 15" Id="df5f3fe588b144bf9224467f07426792" Visible="False" xmlns="http://www.ni.com/PlatformFramework">
+					<p.Text>x</p.Text>
+				</NodeLabel>
+				<NodeLabel AttachedTo="75c441c5884b49f3aee7bc0603fd60e0" Bounds="315 522 30 15" Id="8b61cbf6f3884c67b730b598831c7afe" Visible="False" xmlns="http://www.ni.com/PlatformFramework">
+					<p.Text>y</p.Text>
+				</NodeLabel>
+				<NodeLabel AttachedTo="67561ea7da0b4fa291523e757d1cb4c7" Bounds="415 502 30 15" Id="f16b308adcca4343b6e4bd41e4dce974" Visible="False" xmlns="http://www.ni.com/PlatformFramework">
+					<p.Text>x</p.Text>
+				</NodeLabel>
+				<DataAccessor Bounds="640 550 40 15" DataItem="1bb04618089f413ca8152e7f2067af6d" Id="90a02171a61b4b99a20286131205974a" Label="caaa6edf5c1d4ea98dd521d597a059f5" xmlns="http://www.ni.com/MocCommon">
+					<Terminal DataType="Double" Direction="Input" Hotspot="3 5" Id="Value" xmlns="http://www.ni.com/PlatformFramework" />
+				</DataAccessor>
+				<NodeLabel AttachedTo="90a02171a61b4b99a20286131205974a" Bounds="685 550 40 14" Id="caaa6edf5c1d4ea98dd521d597a059f5" xmlns="http://www.ni.com/PlatformFramework">
+					<p.Text>CHAUD</p.Text>
+				</NodeLabel>
+				<Wire Id="8a675f5655ff45e591ee2f5b9db19fe1" Joints="N(6615658d4edf49bf934182bccb9ae5fe:max(x,y\))|(515,525) h(57) B(1) h(43) B(2) N(d8c7ac30cde24076b75df2175e16a109:c0t0v)|(815,525) B(2) v(-45) N(712a0620f9b443dea4a142f2da534807:c1t0v)|(990,480) B(2) v(30) N(90a02171a61b4b99a20286131205974a:Value)|(643,555) B(1) v(-475) N(fa8422bd79ec405d9a59c7602f6bde42:x)|(650,50)" xmlns="http://www.ni.com/PlatformFramework" />
+				<Multiply Bounds="790 260 30 30" Id="cadbf119e895426e84f52737c500cfff" Terminals="o=52ca0d60a48043afb19ae094c9dad7cc, c0t0v=40fde3f951304cc5998dbc137a8afb63, c1t0v=fbfa376ce72440ccbaf09bd668f0cc4e" />
+				<Literal Bounds="715 275 40 16" DataType="Double" Id="42915b14b7c04b4b85154ce9eeb6898e" Label="b6898ff332a141ffacc586569ad5d025" xmlns="http://www.ni.com/MocCommon">
+					<p.Data>0x4034000000000000</p.Data>
+					<NumericBehavior Interpretation="Exact" ValueFormatter="DisplayFormat=Automatic:Digits=6:DigitDisplayType=SignificantDigits:MinimumFieldWidth=0:AlwaysShowSign=False:ShowThousandsSeparator=False" />
+				</Literal>
+				<NodeLabel AttachedTo="42915b14b7c04b4b85154ce9eeb6898e" Bounds="715 257 30 15" Id="b6898ff332a141ffacc586569ad5d025" Visible="False" xmlns="http://www.ni.com/PlatformFramework">
+					<p.Text>entrée 1</p.Text>
+				</NodeLabel>
+				<Wire Id="fbfa376ce72440ccbaf09bd668f0cc4e" Joints="N(42915b14b7c04b4b85154ce9eeb6898e:Out)|(755,280) N(cadbf119e895426e84f52737c500cfff:c1t0v)|(790,280)" xmlns="http://www.ni.com/PlatformFramework" />
+				<Multiply Bounds="800 405 30 30" Id="ca7256ef86ec46eaba573f90ef088702" Terminals="o=3624433ac0314b748ff6da8b41e9105f, c0t0v=117c8cf43bca4c999b34f35ea2fac56f, c1t0v=3eb7b7fdbf3a4f59abb7dbac90bc2688" />
+				<Literal Bounds="725 420 40 16" DataType="Double" Id="e7be08ad983d4d0a809444550d650d2b" Label="d1e5b15dcdf146d3b714c2730a9cb040" xmlns="http://www.ni.com/MocCommon">
+					<p.Data>0x404E000000000000</p.Data>
+					<NumericBehavior Interpretation="Exact" ValueFormatter="DisplayFormat=Automatic:Digits=6:DigitDisplayType=SignificantDigits:MinimumFieldWidth=0:AlwaysShowSign=False:ShowThousandsSeparator=False" />
+				</Literal>
+				<Wire Id="3eb7b7fdbf3a4f59abb7dbac90bc2688" Joints="N(e7be08ad983d4d0a809444550d650d2b:Out)|(765,425) N(ca7256ef86ec46eaba573f90ef088702:c1t0v)|(800,425)" xmlns="http://www.ni.com/PlatformFramework" />
+				<NodeLabel AttachedTo="e7be08ad983d4d0a809444550d650d2b" Bounds="725 402 30 15" Id="d1e5b15dcdf146d3b714c2730a9cb040" Visible="False" xmlns="http://www.ni.com/PlatformFramework">
+					<p.Text>entrée 1</p.Text>
+				</NodeLabel>
+				<Multiply Bounds="815 520 30 30" Id="d8c7ac30cde24076b75df2175e16a109" Terminals="o=f7ef222e24a244e9888bda4cbc308bbd, c0t0v=8a675f5655ff45e591ee2f5b9db19fe1, c1t0v=3bb024813f39476799f094f5bcada6bf" />
+				<Literal Bounds="740 535 40 16" DataType="Double" Id="5b0c7ee6a9ad46a8af117dd49e64af36" Label="a5a4afa3f89248a886d5a67235177742" xmlns="http://www.ni.com/MocCommon">
+					<p.Data>0x4059000000000000</p.Data>
+					<NumericBehavior Interpretation="Exact" ValueFormatter="DisplayFormat=Automatic:Digits=6:DigitDisplayType=SignificantDigits:MinimumFieldWidth=0:AlwaysShowSign=False:ShowThousandsSeparator=False" />
+				</Literal>
+				<Wire Id="3bb024813f39476799f094f5bcada6bf" Joints="N(5b0c7ee6a9ad46a8af117dd49e64af36:Out)|(780,540) N(d8c7ac30cde24076b75df2175e16a109:c1t0v)|(815,540)" xmlns="http://www.ni.com/PlatformFramework" />
+				<NodeLabel AttachedTo="5b0c7ee6a9ad46a8af117dd49e64af36" Bounds="740 517 30 15" Id="a5a4afa3f89248a886d5a67235177742" Visible="False" xmlns="http://www.ni.com/PlatformFramework">
+					<p.Text>entrée 1</p.Text>
+				</NodeLabel>
+				<Add Bounds="870 325 30 30" Id="659da953d5cb4d21b2a23ef1f10b1e68" Terminals="o=eb0a44d646a54590bd774a708034e464, c0t0v=52ca0d60a48043afb19ae094c9dad7cc, c1t0v=3624433ac0314b748ff6da8b41e9105f" />
+				<Add Bounds="910 335 30 30" Id="e4c431917a914735b062cb0a73ac7a9a" Terminals="o=ca95d4cd51284e5cb1034fd8ef4da5d4, c0t0v=eb0a44d646a54590bd774a708034e464, c1t0v=f7ef222e24a244e9888bda4cbc308bbd" />
+				<Wire Id="eb0a44d646a54590bd774a708034e464" Joints="N(659da953d5cb4d21b2a23ef1f10b1e68:o)|(900,340) N(e4c431917a914735b062cb0a73ac7a9a:c0t0v)|(910,340)" xmlns="http://www.ni.com/PlatformFramework" />
+				<Wire Id="40fde3f951304cc5998dbc137a8afb63" Joints="N(3a5c2dfaa568499482c850cf2bec7e35:max(x,y\))|(500,270) h(92) v(-5) B(2) h(28) B(3) N(cadbf119e895426e84f52737c500cfff:c0t0v)|(790,265) B(3) v(35) B(5) N(916fed8a9c448998b0dffc438d2e8c3:Value)|(638,300) B(5) v(15) h(325) v(140) N(e1f2cf1135ba4161b6331bd3ccb589e3:c0t0v)|(950,455) B(2) v(-100) N(9ad3af29d9e14fdda6ce5aecd2782f75:x)|(650,165)" xmlns="http://www.ni.com/PlatformFramework" />
+				<Add Bounds="950 450 30 30" Id="e1f2cf1135ba4161b6331bd3ccb589e3" Terminals="o=df78baa945624d5685882ee9ed32eb94, c0t0v=40fde3f951304cc5998dbc137a8afb63, c1t0v=117c8cf43bca4c999b34f35ea2fac56f" />
+				<Add Bounds="990 460 30 30" Id="712a0620f9b443dea4a142f2da534807" Terminals="o=33e895dc20a4ce4a942428e187fc2a2, c0t0v=df78baa945624d5685882ee9ed32eb94, c1t0v=8a675f5655ff45e591ee2f5b9db19fe1" />
+				<Wire Id="df78baa945624d5685882ee9ed32eb94" Joints="N(e1f2cf1135ba4161b6331bd3ccb589e3:o)|(980,465) N(712a0620f9b443dea4a142f2da534807:c0t0v)|(990,465)" xmlns="http://www.ni.com/PlatformFramework" />
+				<Divide Bounds="1100 380 30 30" Id="3ccdd787296b460690d48166cae22683" />
+				<Wire Id="ca95d4cd51284e5cb1034fd8ef4da5d4" Joints="N(e4c431917a914735b062cb0a73ac7a9a:o)|(940,350) h(89) v(35) N(3ccdd787296b460690d48166cae22683:x)|(1100,385)" xmlns="http://www.ni.com/PlatformFramework" />
+				<DataAccessor Bounds="1180 405 40 15" DataItem="9d5619f6a3a8495a8c68f4c3d5863881" Id="1d57f2fb4620401eb6fd9e667f2223ee" Label="28135544a2c04b9a9c9357c3e0bd4ea5" xmlns="http://www.ni.com/MocCommon">
+					<Terminal DataType="Double" Direction="Input" Hotspot="3 5" Id="Value" xmlns="http://www.ni.com/PlatformFramework" />
+				</DataAccessor>
+				<NodeLabel AttachedTo="1d57f2fb4620401eb6fd9e667f2223ee" Bounds="1225 405 120 14" Id="28135544a2c04b9a9c9357c3e0bd4ea5" xmlns="http://www.ni.com/PlatformFramework">
+					<p.Text>vitesse du ventilateur</p.Text>
+				</NodeLabel>
+				<DataAccessor Bounds="1175 365 40 15" DataItem="235ce4c4978442c382e90110ebb60ea2" Id="1524af651ca342fea70a8358a308eb51" Label="d0cd85e9b2204f6cb2974f2de287be73" xmlns="http://www.ni.com/MocCommon">
+					<Terminal DataType="Double" Direction="Input" Hotspot="3 5" Id="Value" xmlns="http://www.ni.com/PlatformFramework" />
+				</DataAccessor>
+				<NodeLabel AttachedTo="1524af651ca342fea70a8358a308eb51" Bounds="1220 365 124 14" Id="d0cd85e9b2204f6cb2974f2de287be73" xmlns="http://www.ni.com/PlatformFramework">
+					<p.Text>evolution de la vitesse</p.Text>
+				</NodeLabel>
+				<Add Bounds="1050 495 30 30" Id="4253d28e8d44b9f8503af844733ac8e" Terminals="o=2dbd80ab0178488191f0d8653c70dc45, c0t0v=33e895dc20a4ce4a942428e187fc2a2, c1t0v=dba6e190a5e48909832223e94919e6b" />
+				<Wire Id="33e895dc20a4ce4a942428e187fc2a2" Joints="N(712a0620f9b443dea4a142f2da534807:o)|(1020,475) h(5) v(25) N(4253d28e8d44b9f8503af844733ac8e:c0t0v)|(1050,500)" xmlns="http://www.ni.com/PlatformFramework" />
+				<Literal Bounds="945 510 50 16" DataType="Double" Id="8eedd78d4194b969675e9599a5ed176" Label="ffbe7556a7e7415b8777a4991cf2269a" xmlns="http://www.ni.com/MocCommon">
+					<p.Data>0x3F50624DD2F1A9FC</p.Data>
+					<NumericBehavior Interpretation="Exact" ValueFormatter="DisplayFormat=Automatic:Digits=6:DigitDisplayType=SignificantDigits:MinimumFieldWidth=0:AlwaysShowSign=False:ShowThousandsSeparator=False" />
+				</Literal>
+				<NodeLabel AttachedTo="8eedd78d4194b969675e9599a5ed176" Bounds="945 492 30 15" Id="ffbe7556a7e7415b8777a4991cf2269a" Visible="False" xmlns="http://www.ni.com/PlatformFramework">
+					<p.Text>entrée 1</p.Text>
+				</NodeLabel>
+				<Wire Id="dba6e190a5e48909832223e94919e6b" Joints="N(8eedd78d4194b969675e9599a5ed176:Out)|(995,515) N(4253d28e8d44b9f8503af844733ac8e:c1t0v)|(1050,515)" xmlns="http://www.ni.com/PlatformFramework" />
+				<Wire Id="2dbd80ab0178488191f0d8653c70dc45" Joints="N(4253d28e8d44b9f8503af844733ac8e:o)|(1080,510) h(5) v(-110) N(3ccdd787296b460690d48166cae22683:y)|(1100,400)" xmlns="http://www.ni.com/PlatformFramework" />
+				<Wire Id="52ca0d60a48043afb19ae094c9dad7cc" Joints="N(cadbf119e895426e84f52737c500cfff:o)|(820,275) h(5) v(55) N(659da953d5cb4d21b2a23ef1f10b1e68:c0t0v)|(870,330)" xmlns="http://www.ni.com/PlatformFramework" />
+				<Wire Id="3624433ac0314b748ff6da8b41e9105f" Joints="N(ca7256ef86ec46eaba573f90ef088702:o)|(830,420) h(6) v(-75) N(659da953d5cb4d21b2a23ef1f10b1e68:c1t0v)|(870,345)" xmlns="http://www.ni.com/PlatformFramework" />
+				<Wire Id="f7ef222e24a244e9888bda4cbc308bbd" Joints="N(d8c7ac30cde24076b75df2175e16a109:o)|(845,535) h(10) v(-180) N(e4c431917a914735b062cb0a73ac7a9a:c1t0v)|(910,355)" xmlns="http://www.ni.com/PlatformFramework" />
+				<DataAccessor Bounds="100 275 40 15" DataItem="c0b221518ed44b2daceb905a78212c0d" Id="b8cf6c036a8b45979b6df1c2ba535ed1" Label="3afe3d2ec12c47d5b06d9f3c54a1c760" xmlns="http://www.ni.com/MocCommon">
+					<Terminal DataType="Double" Direction="Output" Hotspot="40 5" Id="Value" xmlns="http://www.ni.com/PlatformFramework" />
+				</DataAccessor>
+				<NodeLabel AttachedTo="b8cf6c036a8b45979b6df1c2ba535ed1" Bounds="7 275 88 14" Id="3afe3d2ec12c47d5b06d9f3c54a1c760" xmlns="http://www.ni.com/PlatformFramework">
+					<p.Text>Température °C</p.Text>
+				</NodeLabel>
+				<Wire Id="425245c73d524204b0296710fac00072" Joints="N(3ccdd787296b460690d48166cae22683:x/y)|(1130,395) h(7) B(1) v(-25) N(1524af651ca342fea70a8358a308eb51:Value)|(1178,370) B(1) v(15) N(1d57f2fb4620401eb6fd9e667f2223ee:Value)|(1183,410)" xmlns="http://www.ni.com/PlatformFramework" />
+				<IsGreater Bounds="650 160 30 30" Id="9ad3af29d9e14fdda6ce5aecd2782f75" />
+				<Literal Bounds="605 175 40 16" DataType="Double" Id="7474ed106c154aaa97d407750516cb17" Label="7884c94592914556991d66ce56c77b53" xmlns="http://www.ni.com/MocCommon">
+					<p.Data>0x0</p.Data>
+					<NumericBehavior Interpretation="Exact" ValueFormatter="DisplayFormat=Automatic:Digits=6:DigitDisplayType=SignificantDigits:MinimumFieldWidth=0:AlwaysShowSign=False:ShowThousandsSeparator=False" />
+				</Literal>
+				<NodeLabel AttachedTo="7474ed106c154aaa97d407750516cb17" Bounds="605 157 30 15" Id="7884c94592914556991d66ce56c77b53" Visible="False" xmlns="http://www.ni.com/PlatformFramework">
+					<p.Text>y</p.Text>
+				</NodeLabel>
+				<Wire Id="ba90b9e34c204ebca49d554564368489" Joints="N(7474ed106c154aaa97d407750516cb17:Out)|(645,180) N(9ad3af29d9e14fdda6ce5aecd2782f75:y)|(650,180)" xmlns="http://www.ni.com/PlatformFramework" />
+				<DataAccessor Bounds="695 170 40 15" DataItem="323ef52bf011420a9a15d7b807193386" Id="15c385a3c92a49209ab634acc41f5672" Label="c92f7a67fb83403eae09cbd76575d2c8" xmlns="http://www.ni.com/MocCommon">
+					<Terminal DataType="Boolean" Direction="Input" Hotspot="3 5" Id="Value" xmlns="http://www.ni.com/PlatformFramework" />
+				</DataAccessor>
+				<NodeLabel AttachedTo="15c385a3c92a49209ab634acc41f5672" Bounds="740 170 10 14" Id="c92f7a67fb83403eae09cbd76575d2c8" xmlns="http://www.ni.com/PlatformFramework">
+					<p.Text>1</p.Text>
+				</NodeLabel>
+				<Wire Id="4b1dbd9d423a43fb9406580b878ef45c" Joints="N(9ad3af29d9e14fdda6ce5aecd2782f75:x &gt; y?)|(680,175) N(15c385a3c92a49209ab634acc41f5672:Value)|(698,175)" xmlns="http://www.ni.com/PlatformFramework" />
+				<IsGreater Bounds="645 105 30 30" Id="6a84722fa7ff434ebef7952179efa1d7" />
+				<Literal Bounds="600 120 40 16" DataType="Double" Id="95466d0903d4669956dd402fe17fcca" Label="aa97abe4dcc14de98e18b76258c8b99f" xmlns="http://www.ni.com/MocCommon">
+					<p.Data>0x0</p.Data>
+					<NumericBehavior Interpretation="Exact" ValueFormatter="DisplayFormat=Automatic:Digits=6:DigitDisplayType=SignificantDigits:MinimumFieldWidth=0:AlwaysShowSign=False:ShowThousandsSeparator=False" />
+				</Literal>
+				<Wire Id="81e286b1ce594957a712590d92ab3d1c" Joints="N(95466d0903d4669956dd402fe17fcca:Out)|(640,125) N(6a84722fa7ff434ebef7952179efa1d7:y)|(645,125)" xmlns="http://www.ni.com/PlatformFramework" />
+				<NodeLabel AttachedTo="95466d0903d4669956dd402fe17fcca" Bounds="600 102 30 15" Id="aa97abe4dcc14de98e18b76258c8b99f" Visible="False" xmlns="http://www.ni.com/PlatformFramework">
+					<p.Text>y</p.Text>
+				</NodeLabel>
+				<IsGreater Bounds="650 45 30 30" Id="fa8422bd79ec405d9a59c7602f6bde42" />
+				<Literal Bounds="605 60 40 16" DataType="Double" Id="6fa94bbd79ab48ef8f6840953176a84e" Label="a878b769fb174237b5df099016ae0bf4" xmlns="http://www.ni.com/MocCommon">
+					<p.Data>0x0</p.Data>
+					<NumericBehavior Interpretation="Exact" ValueFormatter="DisplayFormat=Automatic:Digits=6:DigitDisplayType=SignificantDigits:MinimumFieldWidth=0:AlwaysShowSign=False:ShowThousandsSeparator=False" />
+				</Literal>
+				<Wire Id="c56452ead11240b6b44b686fbe114028" Joints="N(6fa94bbd79ab48ef8f6840953176a84e:Out)|(645,65) N(fa8422bd79ec405d9a59c7602f6bde42:y)|(650,65)" xmlns="http://www.ni.com/PlatformFramework" />
+				<NodeLabel AttachedTo="6fa94bbd79ab48ef8f6840953176a84e" Bounds="605 42 30 15" Id="a878b769fb174237b5df099016ae0bf4" Visible="False" xmlns="http://www.ni.com/PlatformFramework">
+					<p.Text>y</p.Text>
+				</NodeLabel>
+				<DataAccessor Bounds="695 110 40 15" DataItem="a31a46636e224ee1ad53f3fe669303ba" Id="745cafd13b474aa4ba698a1a2b39cd39" Label="c2d57a78d180403089bc497049c25da4" xmlns="http://www.ni.com/MocCommon">
+					<Terminal DataType="Boolean" Direction="Input" Hotspot="3 5" Id="Value" xmlns="http://www.ni.com/PlatformFramework" />
+				</DataAccessor>
+				<NodeLabel AttachedTo="745cafd13b474aa4ba698a1a2b39cd39" Bounds="740 110 21 14" Id="c2d57a78d180403089bc497049c25da4" xmlns="http://www.ni.com/PlatformFramework">
+					<p.Text>1_2</p.Text>
+				</NodeLabel>
+				<DataAccessor Bounds="695 55 40 15" DataItem="6c6087c60fcc4320a47cee4db7f0ae51" Id="ae1be4c5fb8a4789bbc083044a633780" Label="a564297f392940bda152c52e64ff8fd3" xmlns="http://www.ni.com/MocCommon">
+					<Terminal DataType="Boolean" Direction="Input" Hotspot="3 5" Id="Value" xmlns="http://www.ni.com/PlatformFramework" />
+				</DataAccessor>
+				<NodeLabel AttachedTo="ae1be4c5fb8a4789bbc083044a633780" Bounds="740 55 21 14" Id="a564297f392940bda152c52e64ff8fd3" xmlns="http://www.ni.com/PlatformFramework">
+					<p.Text>1_3</p.Text>
+				</NodeLabel>
+				<Wire Id="4c56f8e59d8a4230ac53826f7d18a17d" Joints="N(fa8422bd79ec405d9a59c7602f6bde42:x &gt; y?)|(680,60) N(ae1be4c5fb8a4789bbc083044a633780:Value)|(698,60)" xmlns="http://www.ni.com/PlatformFramework" />
+				<Wire Id="d347e9275d9b40de959e7dac74278479" Joints="N(6a84722fa7ff434ebef7952179efa1d7:x &gt; y?)|(675,120) h(14) v(-5) N(745cafd13b474aa4ba698a1a2b39cd39:Value)|(698,115)" xmlns="http://www.ni.com/PlatformFramework" />
+				<Comment Bounds="195 140 360 81.6" Id="9ca72f666cbc47bf8a326bf5b0eb9e19" xmlns="http://www.ni.com/MocCommon">
+					<p.Text>"fuzzification:\r\n•\tFroid : température faible inférieure à 30°C\r\n•\tMoyen : température intermédiaire entre 30°Cà 70°C\r\n•\tChaud : température élevé supérieure à 70°C.\r\n\r\n"</p.Text>
+				</Comment>
+				<Comment Bounds="880 250 300 28" Id="c21a6215fd2b482cabebe550077e638a" SizeToText="False" xmlns="http://www.ni.com/MocCommon">
+					<p.Text>"défuzzification:transformation de la sortie floue \r\nen une valeur tès présice( viteesse du ventilateur)"</p.Text>
+				</Comment>
+				<Comment Bounds="550 580 345 85" Id="2cc20f4cd4dc4b55b9126baefc8c0373" SizeToText="False" xmlns="http://www.ni.com/MocCommon">
+					<p.Text>"règles floues:•\tSI la température est froid ALORS la vitesse du ventilateur est lente de 20%\r\n•\tSI la température est moyen ALORS la vitesse du ventilateur est moyenne de 60%\r\n•\tSI la température est chaud ALORS la vitesse du ventilateur est rapide de 100%"</p.Text>
+				</Comment>
+				<Comment Bounds="595 20 165 15.1999969" Id="33d97d4e25284ef29cf91d0c9025546a" SizeToText="False" xmlns="http://www.ni.com/MocCommon">
+					<p.Text>commande LED</p.Text>
+				</Comment>
+			</WhileLoop>
+			<NodeLabel AttachedTo="1b05c16a90164433bd7bd017f069b7b2" Bounds="-50 -112 71 14" Id="75515c6e5b4d4feab6ff5d1d6159f19d" IsReadOnly="True" Visible="False" xmlns="http://www.ni.com/PlatformFramework">
+				<p.Text>Boucle While</p.Text>
+			</NodeLabel>
+		</BlockDiagram>
+		<NativeFrontPanel Background="[SMSolidColorBrush]#ffffffff" Height="[float]1600" HtmlPanel="[bool]False" Id="a08e9e841c11424481aae2190446724b" Left="[float]0" PanelSizeMode="Fixed" Top="[float]0" Width="[float]2000">
+			<Rectangle BaseName="[string]Rectangle" Fill="[SMSolidColorBrush]#ffc1c1c1" Height="[float]168" Id="5f07492a9dd24265b6c6eb78046cd382" Left="[float]628" RadiusX="[float]0" RadiusY="[float]0" Stroke="[SMSolidColorBrush]#ff000000" StrokeThickness="[float]2" Top="[float]36" Width="[float]184" xmlns="http://www.ni.com/PlatformFramework" />
+			<PanelExecutionWindow Id="cfe54d7101904467a8f63733f9f45978" />
+			<Rectangle BaseName="[string]Rectangle" Fill="[SMLinearGradientBrush]{Start: 0.4975822 0.9999942}, {End: 0.5024177 5.84563E-06}, {Stops: {Stop: #ff8cdfff 0}, {Stop: #ffee1c25 1}, {Stop: #fffff200 0.6}}" Height="[float]424" Id="a208d376410349f381c705068b721f4a" Left="[float]140" RadiusX="[float]0" RadiusY="[float]0" Stroke="[SMSolidColorBrush]#ff000000" StrokeThickness="[float]2" Top="[float]36" Width="[float]68" xmlns="http://www.ni.com/PlatformFramework" />
+			<Slider BaseName="[string]Slider" Enabled="[bool]True" Foreground="[SMColor]#ff2b3033" Height="[float]424" Id="e610470413a64d69a49eaa79f9c590cb" Interval="[double]1" IsInverted="[bool]False" Label="[UIModel]36114c0a3f2142a3b994f6ea1934d61a" Left="[float]148" Maximum="[double]100" MechanicalAction="[MechanicalAction]SwitchWhenReleased" Orientation="[SMOrientation]Vertical" ScaleVisibility="[SMVisibility]Visible" TabIndex="[int]0" Top="[float]36" Value="{DataItemBinding Id=c0b221518ed44b2daceb905a78212c0d}" xmlns="http://www.ni.com/Controls.LabVIEW.Design" />
+			<Label Foreground="[SMColor]#ff2b3033" Height="[float]16" Id="36114c0a3f2142a3b994f6ea1934d61a" LabelOwner="[UIModel]e610470413a64d69a49eaa79f9c590cb" Left="[float]148" Text="[string]Température °C" Top="[float]16" Width="[float]82" xmlns="http://www.ni.com/PanelCommon" />
+			<Gauge BaseName="[string]Gauge" Enabled="[bool]True" Foreground="[SMColor]#ff2b3033" Height="[float]168" Id="c44f2863863c49beb01b704faebcab9d" InteractionMode="[NumericPointerInteractionModes]EditRange" Interval="[double]1" Label="[UIModel]e81d3fd436ff477c970f5e37d91c7a41" Left="[float]636" Maximum="[double]100" MechanicalAction="[MechanicalAction]SwitchWhenReleased" ScaleArc="[ArcSweep]216,-252" ScaleVisibility="[SMVisibility]Visible" TabIndex="[int]1" Top="[float]36" Value="{DataItemBinding Id=9d5619f6a3a8495a8c68f4c3d5863881}" Width="[float]168" xmlns="http://www.ni.com/Controls.LabVIEW.Design" />
+			<Label Foreground="[SMColor]#ff2b3033" Height="[float]16" Id="e81d3fd436ff477c970f5e37d91c7a41" LabelOwner="[UIModel]c44f2863863c49beb01b704faebcab9d" Left="[float]636" Text="[string]vitesse du ventilateur" Top="[float]16" Width="[float]112" xmlns="http://www.ni.com/PanelCommon" />
+			<Chart BaseName="[string]Graphe déroulant" BorderThickness="[SMThickness]1,1,1,1" ControlResizeMode="[ControlResizeMode]Fixed" DataSource="{DataItemBinding Id=235ce4c4978442c382e90110ebb60ea2}" Enabled="[bool]True" Height="[float]280" Id="fb32b115e9d447b0967879050bff6d42" IsAntiAliased="[bool]False" Label="[UIModel]57952319ebb14e0abf8599c94e8e121c" Left="[float]508" MetadataAlwaysOverridesPlotNames="[bool]False" PlotAreaMargin="[SMThickness]NaN,NaN,NaN,NaN" PreferIndexData="[bool]True" SuppressScaleLayout="[bool]False" TabIndex="[int]2" Top="[float]260" Width="[float]424" xmlns="http://www.ni.com/Controls.LabVIEW.Design">
+				<Axis Adjuster="[RangeAdjuster]ContinuousChart" DisableMappingChanges="[bool]False" Id="41f28cf8cbcc4b43b3ffb27985b8c217" IsInverted="[bool]False" Label="[string]Temps" LabelVisibility="[SMVisibility]Visible" MajorDivisions="[UIModel]c48a7858381143efb31db1f7c4d437f8" MajorGridLines="[UIModel]c959561e930141d0b76837379e4b8e66" Orientation="[SMOrientation]Horizontal" Range="[IRange]2698, 2798, System.Double" ScaleKind="[RangeScaleKind]Linear" ValueType="[Type]Double" Visibility="[SMVisibility]Visible">
+					<RangeLabeledDivisions Id="c48a7858381143efb31db1f7c4d437f8">
+						<p.LabelPresenter Kind="LVRelativeSeconds" Format="0" />
+					</RangeLabeledDivisions>
+					<GridLines Color="[SMColor]#00ffffff" Id="c959561e930141d0b76837379e4b8e66" />
+				</Axis>
+				<Axis Adjuster="[RangeAdjuster]None" DisableMappingChanges="[bool]False" HighLimit="[UIModel]a2ac976b1324ed6aa6c4f75d4de18c8" Id="1a0e6ab51cf9468a9d89a46675259078" IsInverted="[bool]False" Label="[string]Amplitude" LabelVisibility="[SMVisibility]Visible" LowLimit="[UIModel]d65ff17233748a992b87e5780aafbd7" MajorDivisions="[UIModel]7cc7ab7d200460e87172f4ec547ef4d" MajorGridLines="[UIModel]e8e8674aba9b4befbe766c7a63033042" Orientation="[SMOrientation]Vertical" Range="[IRange]0, 110, System.Double" ScaleKind="[RangeScaleKind]Linear" ValueType="[Type]Double" Visibility="[SMVisibility]Visible">
+					<RangeLabeledDivisions Id="7cc7ab7d200460e87172f4ec547ef4d">
+						<p.LabelPresenter Kind="LVRelativeSeconds" Format="G6" ShortFormat="0.000E+0" />
+					</RangeLabeledDivisions>
+					<GridLines Color="[SMColor]#00ffffff" Id="e8e8674aba9b4befbe766c7a63033042" />
+					<RangeLimit Enabled="[bool]False" Fill="[SMSolidColorBrush]#ffee1c24" Id="a2ac976b1324ed6aa6c4f75d4de18c8" Opacity="[double]0.4" Stroke="[SMSolidColorBrush]#ffee1c24" Value="[double]41.74" />
+					<RangeLimit Enabled="[bool]False" Fill="[SMSolidColorBrush]#ff00a64e" Id="d65ff17233748a992b87e5780aafbd7" Opacity="[double]0.4" Stroke="[SMSolidColorBrush]#ff00a64e" Value="[double]41.260000000000005" />
+				</Axis>
+				<Plot HorizontalScale="[UIModel]41f28cf8cbcc4b43b3ffb27985b8c217" Id="11131f99c77743b4b0a26912457d2289" Label="[string]Tracé" VerticalScale="[UIModel]1a0e6ab51cf9468a9d89a46675259078" Visibility="[SMVisibility]Visible">
+					<PlotRenderer Id="99ea9837e124457bab222f4e5e7526f4" LineInterpolation="[SMInterpolation]None" LineStroke="[SMSolidColorBrush]#ff962428" LineStyle="[LineStyle]Solid" LineThickness="[double]1" />
+				</Plot>
+				<PlotRenderer AreaBaseline="[FillBaseline]Zero" BarBaseline="[FillBaseline]Zero" Id="8679a10ec67141fead70188c10f451d9" LineStroke="[SMSolidColorBrush]#ff962428" PointShape="[PointShape]Ellipse" />
+				<PlotRenderer AreaBaseline="[FillBaseline]Zero" BarBaseline="[FillBaseline]Zero" Id="a3a630aeb18841f0969e29cf25828a41" LineStroke="[SMSolidColorBrush]#ff008ee4" PointShape="[PointShape]Rectangle" />
+				<PlotRenderer AreaBaseline="[FillBaseline]Zero" BarBaseline="[FillBaseline]Zero" Id="9851c9bf14264660a2087740d880ffb8" LineStroke="[SMSolidColorBrush]#ffe2b683" PointShape="[PointShape]Diamond" />
+				<PlotRenderer AreaBaseline="[FillBaseline]Zero" BarBaseline="[FillBaseline]Zero" Id="a689c8dcd5084fb2a9b97d1ad2a05d87" LineStroke="[SMSolidColorBrush]#ffb7ac1f" PointShape="[PointShape]Cross" />
+				<PlotRenderer AreaBaseline="[FillBaseline]Zero" BarBaseline="[FillBaseline]Zero" Id="5c4c5988fa1642ca815eaa3993538885" LineStroke="[SMSolidColorBrush]#ffaedcef" PointShape="[PointShape]Ellipse" />
+				<PlotRenderer AreaBaseline="[FillBaseline]Zero" BarBaseline="[FillBaseline]Zero" Id="6b483449c8f47c78bcbf6c648db36e4" LineStroke="[SMSolidColorBrush]#ffa08bb0" PointShape="[PointShape]Rectangle" />
+				<PlotRenderer AreaBaseline="[FillBaseline]Zero" BarBaseline="[FillBaseline]Zero" Id="28a4214e5c3f4afb8e5f1cf82a6e0349" LineStroke="[SMSolidColorBrush]#ff7f7f7f" PointShape="[PointShape]Diamond" />
+				<PlotRenderer AreaBaseline="[FillBaseline]Zero" BarBaseline="[FillBaseline]Zero" Id="34036ebaafc942b8a44eb31bcc683fe0" LineStroke="[SMSolidColorBrush]#ff91685c" PointShape="[PointShape]Cross" />
+			</Chart>
+			<PlotLegend Enabled="[bool]True" Graph="[UIModel]fb32b115e9d447b0967879050bff6d42" Height="[float]28" Id="310c39d450564957b11756eefe06d59f" Left="[float]939" Top="[float]260" xmlns="http://www.ni.com/Controls.LabVIEW.Design" />
+			<CursorLegend DefaultCursorForeground="[SMSolidColorBrush]#ff000000" Enabled="[bool]True" Graph="[UIModel]fb32b115e9d447b0967879050bff6d42" Height="[float]102" Id="76ac38898f2f4b71b53e1442b46c6b66" Left="[float]513" NameColumnWidth="[double]80" Top="[float]569" Visible="[bool]False" Width="[float]251" XColumnWidth="[double]30" YColumnWidth="[double]30" xmlns="http://www.ni.com/Controls.LabVIEW.Design" />
+			<ScaleLegend Enabled="[bool]True" Graph="[UIModel]fb32b115e9d447b0967879050bff6d42" Height="[float]54" Id="ad7666051b864d618c5d45bad64770bf" Left="[float]939" Top="[float]438" Visible="[bool]False" xmlns="http://www.ni.com/Controls.LabVIEW.Design" />
+			<GraphTools Enabled="[bool]True" Graph="[UIModel]fb32b115e9d447b0967879050bff6d42" Id="12a112fd45f648d09a578f8c8b2e59e9" Left="[float]513" Top="[float]547" Visible="[bool]False" xmlns="http://www.ni.com/Controls.LabVIEW.Design" />
+			<Label Foreground="[SMColor]#ff2b3033" Height="[float]16" Id="57952319ebb14e0abf8599c94e8e121c" LabelOwner="[UIModel]fb32b115e9d447b0967879050bff6d42" Left="[float]508" Text="[string]evolution de la vitesse" Top="[float]240" Width="[float]118" xmlns="http://www.ni.com/PanelCommon" />
+			<Button BaseName="[string]Arrêter" Content="[string]Arrêter" Enabled="[bool]True" FalseForeground="[SMColor]#ffff0000" Foreground="[SMColor]#ffff0000" Height="[float]25" Id="329c390b78ff4b298bee4138c673789f" IncludeInCapture="[bool]False" IsMomentary="[bool]False" Label="[UIModel]1e0d33a532ac4dafa80f349244d0387b" Left="[float]932" Shape="[ButtonShape]Square" TabIndex="[int]3" Top="[float]52" TrueForeground="[SMColor]#ffff0000" Value="{DataItemBinding Id=51691ad19c954c56846f88013a2d3adb}" Width="[float]72" xmlns="http://www.ni.com/Controls.LabVIEW.Design" />
+			<Label Foreground="[SMColor]#ff2b3033" Height="[float]16" Id="1e0d33a532ac4dafa80f349244d0387b" LabelOwner="[UIModel]329c390b78ff4b298bee4138c673789f" Left="[float]932" Text="[string]STOP" Top="[float]32" Width="[float]28" xmlns="http://www.ni.com/PanelCommon" />
+			<NumericText BaseName="[string]Numeric" Enabled="[bool]True" Foreground="[SMColor]#ff2b3033" Height="[float]24" Id="8716061318cf4292a257c387cb3367f9" Interval="[double]1" IsReadOnly="[bool]True" Label="[UIModel]e60326cbca074e2ba0dc88bda56cf1ef" Left="[float]340" Maximum="[double]Infinity" Minimum="[double]-Infinity" TabIndex="[int]4" Top="[float]140" Value="{DataItemBinding Id=c861975422e94a908e1b78faaf7aadb5}" ValueFormatter="[string]LV:G6" ValueType="[Type]Double" Width="[float]72" xmlns="http://www.ni.com/Controls.LabVIEW.Design" />
+			<Label Foreground="[SMColor]#ff2b3033" Height="[float]16" Id="e60326cbca074e2ba0dc88bda56cf1ef" LabelOwner="[UIModel]8716061318cf4292a257c387cb3367f9" Left="[float]340" Text="[string]FROID" Top="[float]120" Width="[float]34" xmlns="http://www.ni.com/PanelCommon" />
+			<NumericText BaseName="[string]Numeric" Enabled="[bool]True" Foreground="[SMColor]#ff2b3033" Height="[float]24" Id="24d941baa602469cb93201a35e2f4709" Interval="[double]1" IsReadOnly="[bool]True" Label="[UIModel]dedcb95dfbf94f3d94e032fbeff8744a" Left="[float]340" Maximum="[double]Infinity" Minimum="[double]-Infinity" TabIndex="[int]5" Top="[float]236" Value="{DataItemBinding Id=48d8afd313646cd8cb91706e24913f8}" ValueFormatter="[string]LV:G6" ValueType="[Type]Double" Width="[float]72" xmlns="http://www.ni.com/Controls.LabVIEW.Design" />
+			<Label Foreground="[SMColor]#ff2b3033" Height="[float]16" Id="dedcb95dfbf94f3d94e032fbeff8744a" LabelOwner="[UIModel]24d941baa602469cb93201a35e2f4709" Left="[float]340" Text="[string]MOYEN" Top="[float]216" Width="[float]42" xmlns="http://www.ni.com/PanelCommon" />
+			<NumericText BaseName="[string]Numeric" Enabled="[bool]True" Foreground="[SMColor]#ff2b3033" Height="[float]24" Id="50953b84dbd04f3ba51a67aa8ce305fd" Interval="[double]1" IsReadOnly="[bool]True" Label="[UIModel]9a41c32d8d364c0b8adb78c8becb34a3" Left="[float]340" Maximum="[double]Infinity" Minimum="[double]-Infinity" TabIndex="[int]6" Top="[float]324" Value="{DataItemBinding Id=1bb04618089f413ca8152e7f2067af6d}" ValueFormatter="[string]LV:G6" ValueType="[Type]Double" Width="[float]72" xmlns="http://www.ni.com/Controls.LabVIEW.Design" />
+			<Label Foreground="[SMColor]#ff2b3033" Height="[float]16" Id="9a41c32d8d364c0b8adb78c8becb34a3" LabelOwner="[UIModel]50953b84dbd04f3ba51a67aa8ce305fd" Left="[float]340" Text="[string]CHAUD" Top="[float]304" Width="[float]41" xmlns="http://www.ni.com/PanelCommon" />
+			<LED BaseName="[string]Round LED" Enabled="[bool]True" FalseContent="[string]Off" Height="[float]24" Id="67e2904091994651aaa99c4101c604d6" IsReadOnly="[bool]True" Label="[UIModel]2a39fc26b25c4b9baf6532f80ce050ac" Left="[float]276" Shape="[LEDShape]Round" TabIndex="[int]7" Top="[float]140" TrueBackground="[SMSolidColorBrush]#ff8cdfff" TrueContent="[string]On" Value="{DataItemBinding Id=323ef52bf011420a9a15d7b807193386}" Width="[float]24" xmlns="http://www.ni.com/Controls.LabVIEW.Design" />
+			<Label Foreground="[SMColor]#ff2b3033" Height="[float]0" Id="2a39fc26b25c4b9baf6532f80ce050ac" LabelOwner="[UIModel]67e2904091994651aaa99c4101c604d6" Left="[float]276" Text="[string]1" Top="[float]120" Visible="[bool]False" Width="[float]0" xmlns="http://www.ni.com/PanelCommon" />
+			<LED BaseName="[string]Round LED" Enabled="[bool]True" FalseContent="[string]Off" Height="[float]24" Id="b7bda9cc04c547f38e40bed533a0d9cf" IsReadOnly="[bool]True" Label="[UIModel]955ccee188d84072bda521b08397a2e2" Left="[float]276" Shape="[LEDShape]Round" TabIndex="[int]8" Top="[float]236" TrueBackground="[SMSolidColorBrush]#ffffff00" TrueContent="[string]On" Value="{DataItemBinding Id=a31a46636e224ee1ad53f3fe669303ba}" Width="[float]24" xmlns="http://www.ni.com/Controls.LabVIEW.Design" />
+			<Label Foreground="[SMColor]#ff2b3033" Height="[float]0" Id="955ccee188d84072bda521b08397a2e2" LabelOwner="[UIModel]b7bda9cc04c547f38e40bed533a0d9cf" Left="[float]276" Text="[string]1_2" Top="[float]216" Visible="[bool]False" Width="[float]0" xmlns="http://www.ni.com/PanelCommon" />
+			<LED BaseName="[string]Round LED" Enabled="[bool]True" FalseContent="[string]Off" Height="[float]24" Id="bf4779b6d284605b67a153eee4c2f73" IsReadOnly="[bool]True" Label="[UIModel]502696906f014216947ea945477f31ad" Left="[float]276" Shape="[LEDShape]Round" TabIndex="[int]9" Top="[float]324" TrueBackground="[SMSolidColorBrush]#ffee1c25" TrueContent="[string]On" Value="{DataItemBinding Id=6c6087c60fcc4320a47cee4db7f0ae51}" Width="[float]24" xmlns="http://www.ni.com/Controls.LabVIEW.Design" />
+			<Label Foreground="[SMColor]#ff2b3033" Height="[float]0" Id="502696906f014216947ea945477f31ad" LabelOwner="[UIModel]bf4779b6d284605b67a153eee4c2f73" Left="[float]276" Text="[string]1_3" Top="[float]304" Visible="[bool]False" Width="[float]0" xmlns="http://www.ni.com/PanelCommon" />
+			<Text BaseName="[string]Texte" Foreground="[SMColor]#ff2b3033" Height="[float]40" Id="ca5d23faa3eb48908f6c0d36700cc561" Left="[float]596" SizeMode="[TextModelSizeMode]Fixed" Text="[string]COMMANDE PAR LOGIQUE FLOUE&#xA;" TextWrapping="[TextWrapping]Wrap" Top="[float]596" Width="[float]296" xmlns="http://www.ni.com/PlatformFramework">
+				<FontSetting FontFamily="Segoe UI" FontSize="14" Id="a3a8aece38974d2aa87bcbd84fe9aed8" />
+			</Text>
+			<Text BaseName="[string]Texte" Foreground="[SMColor]#ff2b3033" Height="[float]27" Id="877492d07e284a59bda2d29481b73655" Left="[float]630" SizeMode="[TextModelSizeMode]Fixed" Text="[string]TSIRINIAINA Harisoa Irina Jennidah" TextWrapping="[TextWrapping]Wrap" Top="[float]644" Width="[float]228" xmlns="http://www.ni.com/PlatformFramework">
+				<FontSetting FontFamily="Segoe UI" FontSize="11" Id="220c0aef729d48f4a487984a28d76566" />
+			</Text>
+		</NativeFrontPanel>
+		<DataItem AdaptToDiagramType="True" DataType="Double" Id="c0b221518ed44b2daceb905a78212c0d" Name="Température °C" xmlns="http://www.ni.com/MocCommon">
+			<p.DefaultValue>0x0</p.DefaultValue>
+		</DataItem>
+		<DataItem AdaptToDiagramType="True" DataType="Double" Id="9d5619f6a3a8495a8c68f4c3d5863881" Name="vitesse du ventilateur" xmlns="http://www.ni.com/MocCommon">
+			<p.DefaultValue>0x0</p.DefaultValue>
+		</DataItem>
+		<DataItem AdaptToDiagramType="True" BufferSize="1024" DataType="Double" Id="235ce4c4978442c382e90110ebb60ea2" Name="evolution de la vitesse" xmlns="http://www.ni.com/MocCommon" />
+		<DataItem DataType="Boolean" Id="51691ad19c954c56846f88013a2d3adb" IsLatched="True" Name="STOP" xmlns="http://www.ni.com/MocCommon">
+			<p.DefaultValue>False</p.DefaultValue>
+		</DataItem>
+		<DataItem AdaptToDiagramType="True" DataType="Double" Id="c861975422e94a908e1b78faaf7aadb5" Name="FROID" xmlns="http://www.ni.com/MocCommon">
+			<p.DefaultValue>0x0</p.DefaultValue>
+		</DataItem>
+		<DataItem AdaptToDiagramType="True" DataType="Double" Id="48d8afd313646cd8cb91706e24913f8" Name="MOYEN" xmlns="http://www.ni.com/MocCommon">
+			<p.DefaultValue>0x0</p.DefaultValue>
+		</DataItem>
+		<DataItem AdaptToDiagramType="True" DataType="Double" Id="1bb04618089f413ca8152e7f2067af6d" Name="CHAUD" xmlns="http://www.ni.com/MocCommon">
+			<p.DefaultValue>0x0</p.DefaultValue>
+		</DataItem>
+		<DataItem AdaptToDiagramType="True" DataType="Boolean" Id="323ef52bf011420a9a15d7b807193386" Name="1" xmlns="http://www.ni.com/MocCommon">
+			<p.DefaultValue>False</p.DefaultValue>
+		</DataItem>
+		<DataItem AdaptToDiagramType="True" DataType="Boolean" Id="a31a46636e224ee1ad53f3fe669303ba" Name="1_2" xmlns="http://www.ni.com/MocCommon">
+			<p.DefaultValue>False</p.DefaultValue>
+		</DataItem>
+		<DataItem AdaptToDiagramType="True" DataType="Boolean" Id="6c6087c60fcc4320a47cee4db7f0ae51" Name="1_3" xmlns="http://www.ni.com/MocCommon">
+			<p.DefaultValue>False</p.DefaultValue>
+		</DataItem>
+	</VirtualInstrument>
+</SourceFile>
